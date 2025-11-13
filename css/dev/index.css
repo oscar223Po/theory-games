@@ -377,13 +377,13 @@ body {
   align-items: center;
   border-radius: 0.5rem;
   justify-content: center;
-  background-color: #181915;
+  background-color: rgba(24, 25, 21, 0.5764705882);
   border: 0.0625rem solid #303036;
   transition: scale 0.3s, color 0.3s, border 0.3s, background-color 0.3s;
 }
 .main-footer__action {
   border-radius: 0.9375rem;
-  background-color: #181915;
+  background-color: rgba(24, 25, 21, 0.5764705882);
   border: 0.0625rem solid #303036;
 }
 .main-footer__title {
@@ -485,7 +485,7 @@ textarea {
   border-radius: 0.625rem;
   caret-color: inherit;
   transition: border 0.3s;
-  background-color: #181915;
+  background-color: rgba(24, 25, 21, 0.5764705882);
   border: 0.0625rem solid #303036;
 }
 .input.--form-error {
@@ -534,7 +534,7 @@ textarea.input {
 .button--dark {
   height: 3.4375rem;
   padding-inline: 2rem;
-  background: #2e2e2b;
+  background: rgba(46, 46, 43, 0.7254901961);
   border: 0.0625rem solid #47474e;
 }
 .button--fw {
@@ -575,7 +575,7 @@ textarea.input {
   flex-direction: column;
   justify-content: center;
   transition: scale 0.3s, border 0.3s;
-  background-color: #181915;
+  background-color: rgba(24, 25, 21, 0.5764705882);
   border: 0.0625rem solid #303036;
 }
 .item-hero__label {
@@ -607,7 +607,7 @@ textarea.input {
   border-radius: 0.9375rem;
   flex-direction: column;
   transition: border 0.3s;
-  background-color: #181915;
+  background-color: rgba(24, 25, 21, 0.5764705882);
   border: 0.0625rem solid #303036;
 }
 .article-portfolio__picture {
@@ -692,7 +692,7 @@ textarea.input {
 .item-about {
   overflow: hidden;
   border-radius: 0.9375rem;
-  background-color: #181915;
+  background-color: rgba(24, 25, 21, 0.5764705882);
   border: 0.0625rem solid #303036;
   transition: border 0.3s, translate 0.3s;
 }
@@ -781,7 +781,7 @@ textarea.input {
   flex-direction: column;
   justify-content: center;
   transition: scale 0.3s, border 0.3s;
-  background-color: #181915;
+  background-color: rgba(24, 25, 21, 0.5764705882);
   border: 0.0625rem solid #303036;
 }
 .team-about__item h5 {
